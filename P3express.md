@@ -1,5 +1,9 @@
 # Источник
-**За основу брался [p3express V2](https://p3.express/manual/v2/)**
+**За основу брался [p3express V2](https://p3.express/manual/v2/)**  
+| |
+|-|
+| ![p3express scheme](https://github.com/BUMessenger/Docs/blob/task/%2323-create-p3express-table/images/p3.express-poster-ru.png) |  
+
 # Запуск проекта (A)
 | Шаг | Описание | Результат |
 | --- | -------- | --------- |
